@@ -5,3 +5,6 @@
 # Python
 __pycache__/
 /.coverage*
+
+# Sensitive
+/.envrc.local

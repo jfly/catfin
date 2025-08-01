@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "click>=8.1.8",
+    "truststore>=0.10.3",
     "jellyfin-api-client",
 ]
 
@@ -19,7 +20,7 @@ dev = [
 jellyfin-api-client = { path = "packages/jellyfin-api-client", editable = false }
 
 [project.scripts]
-py-template = "py_template.cli:main"
+catfin = "catfin.cli:main"
 
 [tool.ruff.lint]
 extend-select = ["I"]
